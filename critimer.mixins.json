@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.critimer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LocalPlayerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

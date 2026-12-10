@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "critimer",
+  "version": "${version}",
+  "name": "Critimer",
+  "description": "Times your hits on the player under your crosshair, and waits for the fall of a jump to crit.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.critimer.Critimer"] },
+  "mixins": ["critimer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
